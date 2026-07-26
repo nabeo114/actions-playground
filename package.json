@@ -12,7 +12,7 @@
     "audit:fix": "npm audit fix"
   },
   "devDependencies": {
-    "eslint": "^9.0.0",
+    "eslint": "^10.8.0",
     "lodash": "^4.17.20",
     "prettier": "^3.0.0"
   }
