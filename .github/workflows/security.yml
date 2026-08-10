@@ -7,6 +7,10 @@ on:
   pull_request:
     branches:
       - "**"
+  schedule:
+    # GitHub Actions schedule uses UTC.
+    # This runs at 02:00 JST every Sunday (= 17:00 UTC every Saturday).
+    - cron: "0 17 * * 6"
   workflow_dispatch:
 
 concurrency:
